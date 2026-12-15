@@ -1,0 +1,58 @@
+review,strategy,temperature,top_p,model,raw,json_parsed,schema_valid,problems,prompt_tokens,completion_tokens,latency_s,error,sentiment,category,id,true_sentiment,true_category,sentiment_correct,category_correct
+"Absolutely love this mixer grinder. Powerful motor, easy to clean, and it looks great on my counter.",zero_shot,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""positive"",
+  ""rating_estimate"": 5,
+  ""topics"": [
+    ""mixer grinder"",
+    ""motor power"",
+    ""ease of cleaning"",
+    ""aesthetics""
+  ],
+  ""complaint_category"": ""none"",
+  ""suggested_reply"": ""Thank you so much for the wonderful review! We're thrilled to hear that you love your new mixer grinder and are enjoying its performance and design. Happy cooking!""
+}
+```",True,True,[],106,113,1.882,,positive,none,1,positive,none,True,True
+The headphones stopped working after just 9 days. Left earbud is completely dead. Very disappointed.,zero_shot,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""negative"",
+  ""rating_estimate"": 1,
+  ""topics"": [""headphones"", ""durability"", ""left earbud"", ""hardware failure""],
+  ""complaint_category"": ""product_defect"",
+  ""suggested_reply"": ""We are so sorry to hear that your headphones stopped working after only 9 days. This is certainly not the quality we strive for. We would love to make this right by sending you a replacement or issuing a full refund. Please reach out to our support team with your order number so we can assist you immediately.""
+}
+```",True,True,[],105,132,1.013,,negative,product_defect,2,negative,product_defect,True,True
+"Ordered on the 3rd, promised by the 7th, got it on the 16th. Product is fine but this wait was ridiculous.",zero_shot,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""mixed"",
+  ""rating_estimate"": 2,
+  ""topics"": [
+    ""shipping delay"",
+    ""delivery time"",
+    ""product quality""
+  ],
+  ""complaint_category"": ""late_delivery"",
+  ""suggested_reply"": ""Hi there, thank you for sharing your feedback. We sincerely apologize for the significant delay in receiving your order—waiting until the 16th when it was promised by the 7th is certainly not the experience we want our customers to have. We are glad to hear that the product itself is fine, but we understand your frustration regarding the wait. We are looking into our shipping processes to prevent this from happening again. If you'd like to discuss this further, please reach out to our support team.""
+}
+```",True,True,[],117,178,2.142,,mixed,late_delivery,3,negative,late_delivery,False,True
+"Absolutely love this mixer grinder. Powerful motor, easy to clean, and it looks great on my counter.",full,0.0,1.0,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""positive"",
+  ""rating_estimate"": 5,
+  ""topics"": [
+    ""product_quality"",
+    ""usability""
+  ],
+  ""complaint_category"": ""none"",
+  ""suggested_reply"": ""Thank you for the wonderful feedback! We are thrilled to hear that you love your new mixer grinder. If you ever need assistance, please write to support@shopsphere.example.""
+}",True,True,[],801,99,1.577,,positive,none,1,positive,none,True,True
+The headphones stopped working after just 9 days. Left earbud is completely dead. Very disappointed.,full,0.0,1.0,gemini-3.5-flash-lite,"{""sentiment"": ""negative"", ""rating_estimate"": 1, ""topics"": [""product_quality""], ""complaint_category"": ""product_defect"", ""suggested_reply"": ""We are very sorry to hear that your headphones stopped working so soon. Please write to support@shopsphere.example and we will gladly arrange a replacement or refund for you.""}",True,True,[],800,76,1.084,,negative,product_defect,2,negative,product_defect,True,True
+"Ordered on the 3rd, promised by the 7th, got it on the 16th. Product is fine but this wait was ridiculous.",full,0.0,1.0,gemini-3.5-flash-lite,"{
+  ""sentiment"": ""mixed"",
+  ""rating_estimate"": 2,
+  ""topics"": [
+    ""delivery"",
+    ""product_quality""
+  ],
+  ""complaint_category"": ""late_delivery"",
+  ""suggested_reply"": ""We sincerely apologize for the unacceptable delay in your delivery. We are glad you are happy with the product itself, but we understand your frustration with the wait. Please write to support@shopsphere.example so we can assist you further.""
+}",True,True,[],812,111,1.524,,mixed,late_delivery,3,negative,late_delivery,False,True

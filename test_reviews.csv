@@ -1,0 +1,25 @@
+id,review,sentiment,complaint_category
+1,"Absolutely love this mixer grinder. Powerful motor, easy to clean, and it looks great on my counter.",positive,none
+2,"The headphones stopped working after just 9 days. Left earbud is completely dead. Very disappointed.",negative,product_defect
+3,"Ordered on the 3rd, promised by the 7th, got it on the 16th. Product is fine but this wait was ridiculous.",negative,late_delivery
+4,"I ordered a black 43 inch TV and received a 32 inch white one. How does this even happen?",negative,wrong_item
+5,"Called customer care three times, each time they put me on hold and then cut the call. Nobody helped me with my return.",negative,poor_service
+6,"Decent kettle but honestly overpriced. The same one is available for 30 percent less on other sites.",mixed,pricing
+7,"It works. Does what it says. Nothing more to add.",neutral,none
+8,"Great phone, the camera is superb! But it arrived two weeks late.",mixed,late_delivery
+9,"Wow, amazing. The charger melted on the first day. Best purchase of my life, truly.",negative,product_defect
+10,"Product quality bahut accha hai, bilkul paisa vasool. Delivery bhi time pe aa gayi.",positive,none
+11,"Fan is very noisy and wobbles at high speed. Not worth it.",negative,product_defect
+12,"The support executive was so patient and fixed my warranty issue in one call. Impressed.",positive,none
+13,"Package arrived on time. Haven't opened it yet so can't comment on the product.",neutral,none
+14,"Laptop is fast and the display is gorgeous, but the battery barely lasts 3 hours, much less than advertised.",mixed,product_defect
+15,"They sent a phone case for iPhone 14 instead of the Samsung S23 I ordered. Now I have to wait another week for a replacement.",negative,wrong_item
+16,"Price went up by 500 rupees right after I added it to the cart. Feels like a bait and switch.",negative,pricing
+17,"Okay product for the price. Not great, not terrible.",neutral,none
+18,"Five stars. Setup took two minutes and the app is very intuitive.",positive,none
+19,"Delivery partner left the parcel outside the building and nobody informed me. It came 4 days later than the tracking said.",negative,late_delivery
+20,"Refund still not received after 3 weeks. Customer service keeps giving me the same copy-paste answer.",negative,poor_service
+21,"The speaker sounds amazing and the bass is deep. Wish it were a bit cheaper though.",mixed,pricing
+22,"Wrong colour sent, but the support team replaced it in two days without any fuss. Happy with the service.",mixed,wrong_item
+23,"Screen has a dead pixel line right out of the box. Returned it.",negative,product_defect
+24,"Average sound quality, nothing special, but works for casual use.",neutral,none

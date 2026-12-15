@@ -1,0 +1,4 @@
+temperature,runs_per_review,label_consistency,schema_valid_rate,reply_diversity
+0.0,5,0.98,1.0,0.96
+0.5,5,0.96,1.0,0.98
+1.0,5,0.98,1.0,0.94

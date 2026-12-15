@@ -1,0 +1,295 @@
+review,strategy,temperature,top_p,model,raw,json_parsed,schema_valid,problems,prompt_tokens,completion_tokens,latency_s,error,sentiment,category,id,true_sentiment,true_category,sentiment_correct,category_correct
+"Absolutely love this mixer grinder. Powerful motor, easy to clean, and it looks great on my counter.",contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""positive"",
+  ""rating_estimate"": 5,
+  ""topics"": [""mixer grinder"", ""powerful motor"", ""easy to clean"", ""design""],
+  ""complaint_category"": ""none"",
+  ""suggested_reply"": ""We are thrilled to hear that you love your new mixer grinder and find its motor powerful and easy to clean! Thank you for choosing ShopSphere for your home. Please feel free to write to us at support@shopsphere.example if you ever need any assistance.""
+}
+```",True,True,[],189,120,1.386,,positive,none,1,positive,none,True,True
+The headphones stopped working after just 9 days. Left earbud is completely dead. Very disappointed.,contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""negative"",
+  ""rating_estimate"": 1,
+  ""topics"": [
+    ""headphones"",
+    ""product defect"",
+    ""broken""
+  ],
+  ""complaint_category"": ""product_defect"",
+  ""suggested_reply"": ""We are so sorry to hear that your new headphones stopped working after just 9 days! We would be happy to issue a replacement or a full refund for this defective item. Please reach out to us at support@shopsphere.example so we can sort this out for you right away.""
+}
+```",True,True,[],188,131,1.137,,negative,product_defect,2,negative,product_defect,True,True
+"Ordered on the 3rd, promised by the 7th, got it on the 16th. Product is fine but this wait was ridiculous.",contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""negative"",
+  ""rating_estimate"": 2,
+  ""topics"": [
+    ""late delivery"",
+    ""shipping delay"",
+    ""delivery time""
+  ],
+  ""complaint_category"": ""late_delivery"",
+  ""suggested_reply"": ""We sincerely apologize for the unacceptable delay in delivering your order. We completely understand your frustration with the long wait. Please reach out to us at support@shopsphere.example so we can assist you further.""
+}
+```",True,True,[],200,116,0.797,,negative,late_delivery,3,negative,late_delivery,True,True
+I ordered a black 43 inch TV and received a 32 inch white one. How does this even happen?,contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""negative"",
+  ""rating_estimate"": 1,
+  ""topics"": [
+    ""wrong item"",
+    ""incorrect size"",
+    ""incorrect color""
+  ],
+  ""complaint_category"": ""wrong_item"",
+  ""suggested_reply"": ""We sincerely apologize for sending you the wrong TV size and color. We have arranged a replacement for your correct 43-inch black TV right away. Please reach out to us at support@shopsphere.example if you need any further assistance.""
+}
+```",True,True,[],193,125,1.24,,negative,wrong_item,4,negative,wrong_item,True,True
+"Called customer care three times, each time they put me on hold and then cut the call. Nobody helped me with my return.",contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""negative"",
+  ""rating_estimate"": 1,
+  ""topics"": [
+    ""customer care"",
+    ""poor service"",
+    ""return issue"",
+    ""call disconnected""
+  ],
+  ""complaint_category"": ""poor_service"",
+  ""suggested_reply"": ""We sincerely apologize for the frustrating experience you had with our customer care team. We understand how important your return is and would love to resolve this for you immediately. Please write to us at support@shopsphere.example so we can assist you right away.""
+}
+```",True,True,[],194,132,1.422,,negative,poor_service,5,negative,poor_service,True,True
+Decent kettle but honestly overpriced. The same one is available for 30 percent less on other sites.,contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""negative"",
+  ""rating_estimate"": 2,
+  ""topics"": [
+    ""pricing"",
+    ""value for money"",
+    ""kettle""
+  ],
+  ""complaint_category"": ""pricing"",
+  ""suggested_reply"": ""Hi there, we are sorry to hear that you feel our kettle was overpriced compared to other sites. We truly value your feedback and strive to offer the best possible value to our customers. Please feel free to write to us at support@shopsphere.example if you would like to discuss this further.""
+}
+```",True,True,[],190,133,1.215,,negative,pricing,6,mixed,pricing,False,True
+It works. Does what it says. Nothing more to add.,contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""positive"",
+  ""rating_estimate"": 4,
+  ""topics"": [
+    ""performance"",
+    ""product functionality""
+  ],
+  ""complaint_category"": ""none"",
+  ""suggested_reply"": ""Thank you for sharing your feedback with ShopSphere! We are glad to hear that your new item is working just as expected. If you ever need any assistance in the future, please feel free to write to us at support@shopsphere.example.""
+}
+```",True,True,[],181,116,0.891,,positive,none,7,neutral,none,False,True
+"Great phone, the camera is superb! But it arrived two weeks late.",contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""mixed"",
+  ""rating_estimate"": 3,
+  ""topics"": [
+    ""camera quality"",
+    ""delivery delay""
+  ],
+  ""complaint_category"": ""late_delivery"",
+  ""suggested_reply"": ""We are thrilled that you love the phone's camera, but we sincerely apologize for the two-week delay in your delivery. Please reach out to us at support@shopsphere.example so we can look into what happened with your shipment. We appreciate your patience and are here to help you.""
+}
+```",True,True,[],183,129,1.425,,mixed,late_delivery,8,mixed,late_delivery,True,True
+"Wow, amazing. The charger melted on the first day. Best purchase of my life, truly.",contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""negative"",
+  ""rating_estimate"": 1,
+  ""topics"": [
+    ""charger"",
+    ""product safety"",
+    ""defect""
+  ],
+  ""complaint_category"": ""product_defect"",
+  ""suggested_reply"": ""We are deeply sorry to hear about your experience with the charger and that it malfunctioned on the first day. Since this is a serious safety concern, we would like to offer you a full refund or a replacement right away. Please write to us at support@shopsphere.example so we can resolve this for you immediately.""
+}
+```",True,True,[],188,138,1.399,,negative,product_defect,9,negative,product_defect,True,True
+"Product quality bahut accha hai, bilkul paisa vasool. Delivery bhi time pe aa gayi.",contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""positive"",
+  ""rating_estimate"": 5,
+  ""topics"": [
+    ""product quality"",
+    ""value for money"",
+    ""delivery speed""
+  ],
+  ""complaint_category"": ""none"",
+  ""suggested_reply"": ""Thank you so much for your wonderful feedback! We are thrilled to hear that you love the product quality and received your order on time. If you need any assistance in the future, please write to us at support@shopsphere.example.""
+}
+```",True,True,[],189,122,1.298,,positive,none,10,positive,none,True,True
+Fan is very noisy and wobbles at high speed. Not worth it.,contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""negative"",
+  ""rating_estimate"": 1,
+  ""topics"": [
+    ""noise"",
+    ""wobbling"",
+    ""product quality""
+  ],
+  ""complaint_category"": ""product_defect"",
+  ""suggested_reply"": ""We are so sorry to hear that your new fan is noisy and wobbling at high speed. We would be happy to arrange a replacement or a full refund for this defective item. Please write to us at support@shopsphere.example so we can resolve this for you right away.""
+}
+```",True,True,[],183,132,1.67,,negative,product_defect,11,negative,product_defect,True,True
+The support executive was so patient and fixed my warranty issue in one call. Impressed.,contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""positive"",
+  ""rating_estimate"": 5,
+  ""topics"": [
+    ""customer support"",
+    ""warranty""
+  ],
+  ""complaint_category"": ""none"",
+  ""suggested_reply"": ""We are thrilled to hear that our support team resolved your warranty issue quickly and efficiently! Thank you for sharing your wonderful experience with us. Please feel free to reach out at support@shopsphere.example if you ever need further assistance.""
+}
+```",True,True,[],186,113,1.884,,positive,none,12,positive,none,True,True
+Package arrived on time. Haven't opened it yet so can't comment on the product.,contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""neutral"",
+  ""rating_estimate"": 3,
+  ""topics"": [
+    ""delivery"",
+    ""unopened""
+  ],
+  ""complaint_category"": ""none"",
+  ""suggested_reply"": ""Thank you for letting us know your package arrived on time! We hope you love the product once you open it. If you need any assistance, please write to us at support@shopsphere.example.""
+}
+```",True,True,[],188,107,2.025,,neutral,none,13,neutral,none,True,True
+"Laptop is fast and the display is gorgeous, but the battery barely lasts 3 hours, much less than advertised.",contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""mixed"",
+  ""rating_estimate"": 3,
+  ""topics"": [""laptop performance"", ""display"", ""battery life""],
+  ""complaint_category"": ""product_defect"",
+  ""suggested_reply"": ""We are thrilled that you love the speed and gorgeous display of your new laptop, but we sincerely apologize for the battery issue you are experiencing. Since this does not meet our advertised standards, we would be happy to offer you a replacement or a full refund. Please write to us at support@shopsphere.example so we can resolve this for you right away.""
+}
+```",True,True,[],191,136,1.238,,mixed,product_defect,14,mixed,product_defect,True,True
+They sent a phone case for iPhone 14 instead of the Samsung S23 I ordered. Now I have to wait another week for a replacement.,contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""negative"",
+  ""rating_estimate"": 1,
+  ""topics"": [
+    ""wrong item"",
+    ""delivery delay"",
+    ""incorrect product""
+  ],
+  ""complaint_category"": ""wrong_item"",
+  ""suggested_reply"": ""We sincerely apologize for sending you the wrong phone case and for the delay this has caused. We have arranged a replacement for your Samsung S23 to be delivered as quickly as possible. Please write to us at support@shopsphere.example if you need any further assistance.""
+}
+```",True,True,[],199,130,0.758,,negative,wrong_item,15,negative,wrong_item,True,True
+Price went up by 500 rupees right after I added it to the cart. Feels like a bait and switch.,contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""negative"",
+  ""rating_estimate"": 1,
+  ""topics"": [""pricing"", ""cart price change"", ""bait and switch""],
+  ""complaint_category"": ""pricing"",
+  ""suggested_reply"": ""We are truly sorry for the frustration caused by the sudden price change in your cart. We completely understand your concern and would love to look into this for you. Please reach out to us at support@shopsphere.example so we can assist you further.""
+}
+```",True,True,[],193,115,0.919,,negative,pricing,16,negative,pricing,True,True
+"Okay product for the price. Not great, not terrible.",contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""neutral"",
+  ""rating_estimate"": 3,
+  ""topics"": [
+    ""product quality"",
+    ""price""
+  ],
+  ""complaint_category"": ""none"",
+  ""suggested_reply"": ""Thank you for sharing your feedback with ShopSphere! We are glad the product met your expectations for the price, but we hope to provide an even better experience next time. Please feel free to reach out to us at support@shopsphere.example if you need any further assistance.""
+}
+```",True,True,[],180,122,1.689,,neutral,none,17,neutral,none,True,True
+Five stars. Setup took two minutes and the app is very intuitive.,contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""positive"",
+  ""rating_estimate"": 5,
+  ""topics"": [
+    ""setup"",
+    ""app usability""
+  ],
+  ""complaint_category"": ""none"",
+  ""suggested_reply"": ""Thank you for the wonderful feedback! We are thrilled to hear that the setup was easy and you are enjoying the app. Please feel free to write to support@shopsphere.example if you ever need any assistance.""
+}
+```",True,True,[],182,109,1.772,,positive,none,18,positive,none,True,True
+Delivery partner left the parcel outside the building and nobody informed me. It came 4 days later than the tracking said.,contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""negative"",
+  ""rating_estimate"": 1,
+  ""topics"": [
+    ""delivery"",
+    ""late delivery"",
+    ""communication""
+  ],
+  ""complaint_category"": ""late_delivery"",
+  ""suggested_reply"": ""We sincerely apologize for the delayed delivery and the poor handling by our delivery partner. We completely understand how frustrating it is not to be informed about your parcel. Please reach out to us at support@shopsphere.example so we can make this right for you.""
+}
+```",True,True,[],192,125,0.752,,negative,late_delivery,19,negative,late_delivery,True,True
+Refund still not received after 3 weeks. Customer service keeps giving me the same copy-paste answer.,contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""negative"",
+  ""rating_estimate"": 1,
+  ""topics"": [
+    ""refund"",
+    ""customer service"",
+    ""delayed payment""
+  ],
+  ""complaint_category"": ""poor_service"",
+  ""suggested_reply"": ""We sincerely apologize for the delay in processing your refund and the frustration caused by our responses. Please write to us at support@shopsphere.example with your order details so we can resolve this immediately. We truly appreciate your patience while we look into this for you.""
+}
+```",True,True,[],189,127,1.286,,negative,poor_service,20,negative,poor_service,True,True
+The speaker sounds amazing and the bass is deep. Wish it were a bit cheaper though.,contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""positive"",
+  ""rating_estimate"": 4,
+  ""topics"": [
+    ""sound quality"",
+    ""bass"",
+    ""pricing""
+  ],
+  ""complaint_category"": ""pricing"",
+  ""suggested_reply"": ""We are thrilled to hear that you love the amazing sound and deep bass of your new speaker! We understand your feedback regarding the price and will certainly keep it in mind for future offers. Please feel free to write to us at support@shopsphere.example if you need any further assistance.""
+}
+```",True,True,[],186,129,1.251,,positive,pricing,21,mixed,pricing,False,True
+"Wrong colour sent, but the support team replaced it in two days without any fuss. Happy with the service.",contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""positive"",
+  ""rating_estimate"": 4,
+  ""topics"": [
+    ""wrong item"",
+    ""customer support"",
+    ""replacement""
+  ],
+  ""complaint_category"": ""wrong_item"",
+  ""suggested_reply"": ""We are so glad to hear that our team could quickly resolve the issue with your order! Thank you for your patience and for choosing ShopSphere. Please feel free to reach out to us at support@shopsphere.example if you ever need further assistance.""
+}
+```",True,True,[],190,125,1.248,,positive,wrong_item,22,mixed,wrong_item,False,True
+Screen has a dead pixel line right out of the box. Returned it.,contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""negative"",
+  ""rating_estimate"": 1,
+  ""topics"": [
+    ""screen defect"",
+    ""dead pixel"",
+    ""return""
+  ],
+  ""complaint_category"": ""product_defect"",
+  ""suggested_reply"": ""We sincerely apologize for the inconvenience caused by the dead pixel line on your new screen. Since this is a defect, we would be happy to process a replacement or a full refund for you. Please reach out to us at support@shopsphere.example so we can resolve this right away.""
+}
+```",True,True,[],183,132,1.552,,negative,product_defect,23,negative,product_defect,True,True
+"Average sound quality, nothing special, but works for casual use.",contextual,0.0,1.0,gemini-3.5-flash-lite,"```json
+{
+  ""sentiment"": ""neutral"",
+  ""rating_estimate"": 3,
+  ""topics"": [
+    ""sound quality"",
+    ""casual use""
+  ],
+  ""complaint_category"": ""none"",
+  ""suggested_reply"": ""Thank you for sharing your feedback with ShopSphere regarding your recent purchase. We are glad to hear it works for your casual use, and we always strive to improve our products. If you ever need any assistance or have further questions, please feel free to write to support@shopsphere.example.""
+}
+```",True,True,[],181,126,1.053,,neutral,none,24,neutral,none,True,True

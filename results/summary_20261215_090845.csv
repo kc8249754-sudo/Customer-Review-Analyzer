@@ -1,0 +1,6 @@
+strategy,n,json_parse_rate,schema_valid_rate,sentiment_acc,category_acc,avg_prompt_tokens,avg_completion_tokens,avg_latency_s
+zero_shot,24,1.0,1.0,0.917,1.0,105.25,127.875,1.52
+few_shot,24,1.0,1.0,0.917,1.0,812.25,109.958,1.434
+contextual,24,1.0,1.0,0.833,1.0,188.25,121.333,1.362
+system_structured,24,1.0,1.0,0.958,1.0,314.25,100.958,1.479
+full,24,1.0,1.0,0.958,1.0,800.25,84.542,1.389

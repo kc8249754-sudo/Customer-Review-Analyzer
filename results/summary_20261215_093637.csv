@@ -1,0 +1,2 @@
+strategy,n,json_parse_rate,schema_valid_rate,sentiment_acc,category_acc,avg_prompt_tokens,avg_completion_tokens,avg_latency_s
+contextual,24,1.0,1.0,0.833,1.0,188.25,124.583,1.304

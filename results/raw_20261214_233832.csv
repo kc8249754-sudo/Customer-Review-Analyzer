@@ -1,0 +1,19 @@
+review,strategy,temperature,top_p,model,raw,json_parsed,schema_valid,problems,prompt_tokens,completion_tokens,latency_s,error,sentiment,category,id,true_sentiment,true_category,sentiment_correct,category_correct
+"Absolutely love this mixer grinder. Powerful motor, easy to clean, and it looks great on my counter.",zero_shot,0.0,1.0,gemini-flash-latest,"```json
+{
+  ""sentiment"": ""positive"",
+  ""rating_estimate"": 5,
+  ""topics"": [
+    ""motor power"",
+    ""ease of cleaning"",
+    ""design and aesthetics""
+  ],
+  ""complaint_category"": """,False,False,['not parseable as JSON'],106,60,72.619,,,,1,positive,none,False,False
+The headphones stopped working after just 9 days. Left earbud is completely dead. Very disappointed.,zero_shot,0.0,1.0,gemini-flash-latest,"```json
+{
+  ""sentiment"": ""negative"",",False,False,['not parseable as JSON'],105,12,83.366,,,,2,negative,product_defect,False,False
+"Ordered on the 3rd, promised by the 7th, got it on the 16th. Product is fine but this wait was ridiculous.",zero_shot,0.0,1.0,gemini-flash-latest,,False,False,['InternalServerError: Error code: 503'],0,0,0.0,InternalServerError: Error code: 503,,,3,negative,late_delivery,False,False
+"Absolutely love this mixer grinder. Powerful motor, easy to clean, and it looks great on my counter.",full,0.0,1.0,gemini-flash-latest,", no markdown backticks, no comments).
+    *   Reply",False,False,['not parseable as JSON'],801,14,46.711,,,,1,positive,none,False,False
+The headphones stopped working after just 9 days. Left earbud is completely dead. Very disappointed.,full,0.0,1.0,gemini-flash-latest,"{""sentiment"": ""negative"", ""rating_estimate"": 1",False,False,['not parseable as JSON'],800,13,60.235,,,,2,negative,product_defect,False,False
+"Ordered on the 3rd, promised by the 7th, got it on the 16th. Product is fine but this wait was ridiculous.",full,0.0,1.0,gemini-flash-latest,,False,False,['APIConnectionError: Connection error.'],0,0,0.0,APIConnectionError: Connection error.,,,3,negative,late_delivery,False,False

@@ -1,0 +1,3 @@
+strategy,n,json_parse_rate,schema_valid_rate,sentiment_acc,category_acc,avg_prompt_tokens,avg_completion_tokens,avg_latency_s
+zero_shot,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+full,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0

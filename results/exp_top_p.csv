@@ -1,0 +1,4 @@
+top_p,runs_per_review,label_consistency,schema_valid_rate,reply_diversity
+0.1,5,0.98,1.0,0.98
+0.5,5,0.96,1.0,0.96
+1.0,5,1.0,1.0,0.96

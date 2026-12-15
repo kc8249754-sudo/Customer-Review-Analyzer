@@ -1,0 +1,6 @@
+reviews_in_input,input_chars,input_words,tiktoken_estimate,api_prompt_tokens,api_completion_tokens,latency_s,chars_per_token
+1,100,17,21,801,83,2.048,0.12
+3,308,53,72,853,83,0.846,0.36
+6,619,112,144,926,115,1.053,0.67
+12,1051,190,250,1028,139,1.847,1.02
+24,2124,384,485,1266,134,1.535,1.68

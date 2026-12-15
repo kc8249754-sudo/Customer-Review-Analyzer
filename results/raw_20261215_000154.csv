@@ -1,0 +1,43 @@
+review,strategy,temperature,top_p,model,raw,json_parsed,schema_valid,problems,prompt_tokens,completion_tokens,latency_s,error,sentiment,category,id,true_sentiment,true_category,sentiment_correct,category_correct
+"Absolutely love this mixer grinder. Powerful motor, easy to clean, and it looks great on my counter.",zero_shot,0.0,1.0,gemini-flash-latest,"```json
+{
+  ""sentiment"": ""positive"",
+  ""rating_estimate"": 5,
+  ""topics"": [
+    ""motor power"",
+    ""ease of cleaning"",
+    ""design and aesthetics""
+  ],
+  ""complaint_category"": ""none"",
+  ""suggested_reply"": ""Thank you so much for the glowing review! We're thrilled to hear that you love your mixer grinder and that it's delivering both great performance and style to your kitchen counter. Happy cooking!""
+}
+```",True,True,[],106,115,83.002,,positive,none,1,positive,none,True,True
+The headphones stopped working after just 9 days. Left earbud is completely dead. Very disappointed.,zero_shot,0.0,1.0,gemini-flash-latest,"```json
+{
+  ""sentiment"": ""negative"",
+  ""rating_estimate"": 1,
+  ""topics"": [
+    ""product durability"",
+    ""hardware defect"",
+    ""earbuds""
+  ],
+  ""complaint_category"": ""product_defect"",
+  ""suggested_reply"": ""We are so sorry to hear that your headphones stopped working after only 9 days. This is definitely not the experience we want you to have. Please reach out to our customer support team with your order details so we can promptly arrange a free replacement or a full refund.""
+}
+```",True,True,[],105,129,80.049,,negative,product_defect,2,negative,product_defect,True,True
+"Ordered on the 3rd, promised by the 7th, got it on the 16th. Product is fine but this wait was ridiculous.",zero_shot,0.0,1.0,gemini-flash-latest,"```json
+{
+  ""sentiment"": ""mixed"",
+  ""rating_estimate"": 2,
+  ""topics"": [
+    ""shipping delay"",
+    ""delivery timeframe"",
+    ""product satisfaction""
+  ],
+  ""complaint_category"": ""late_delivery"",
+  ""suggested_reply"": ""Thank you for sharing your feedback. We are glad to hear that you are satisfied with the product itself, but we sincerely apologize for the unacceptable delivery delay. Waiting over a week past the promised date does not meet our service standards. We are looking into this shipping issue with our carrier to ensure it doesn't happen again.""
+}
+```",True,True,[],117,140,72.487,,mixed,late_delivery,3,negative,late_delivery,False,True
+"Absolutely love this mixer grinder. Powerful motor, easy to clean, and it looks great on my counter.",full,0.0,1.0,gemini-flash-latest,"{""sentiment"": ""positive"", ""rating_estimate"": 5, ""topics"": [""product_quality"", ""usability""], ""complaint_category"": ""none"", ""suggested_reply"": ""Thank you so much for the glowing review! We are thrilled to hear that the mixer grinder is performing well and looks great in your kitchen. Please feel free to reach out to support@shopsphere.example if you ever need assistance.""}",True,True,[],801,90,104.408,,positive,none,1,positive,none,True,True
+The headphones stopped working after just 9 days. Left earbud is completely dead. Very disappointed.,full,0.0,1.0,gemini-flash-latest,,False,False,['RuntimeError: Gave up after 6 attempts. Last error: Error code: 429'],0,0,0.0,RuntimeError: Gave up after 6 attempts. Last error: Error code: 429,,,2,negative,product_defect,False,False
+"Ordered on the 3rd, promised by the 7th, got it on the 16th. Product is fine but this wait was ridiculous.",full,0.0,1.0,gemini-flash-latest,,False,False,['RuntimeError: Gave up after 6 attempts. Last error: Error code: 429'],0,0,0.0,RuntimeError: Gave up after 6 attempts. Last error: Error code: 429,,,3,negative,late_delivery,False,False
